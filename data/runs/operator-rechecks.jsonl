@@ -334,3 +334,12 @@
 {"at": "2026-11-28T11:29:13+09:00", "result": "ok", "key": "kagawa-city-426", "label": "塔重山公園（kagawa-city-426）"}
 {"at": "2026-11-28T11:29:13+09:00", "result": "ok", "key": "kagawa-city-474", "label": "大島（kagawa-city-474）"}
 {"at": "2026-11-28T11:29:13+09:00", "result": "ok", "key": "kagawa-city-496", "label": "沙弥島（kagawa-city-496）"}
+{"at": "2026-11-29T10:02:46+09:00", "result": "fail", "key": "kagawa-tamamo", "label": "高松城跡 玉藻公園（kagawa-tamamo）", "reason": "根拠の引用がページに無い: 史跡高松城跡(高松市立玉藻公園) … Copyright © Takamatsu", "failures": 41}
+{"at": "2026-11-29T10:02:46+09:00", "result": "fail", "key": "kagawa-88shikokuhenro", "label": "屋島寺（kagawa-88shikokuhenro）", "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会", "failures": 7}
+{"at": "2026-11-29T10:02:46+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-245", "label": "根香寺（kagawa-88shikokuhenro-245）", "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会", "failures": 7}
+{"at": "2026-11-29T10:02:46+09:00", "result": "fail", "key": "kagawa-mannou-mori-89", "label": "香川県満濃池森林公園（kagawa-mannou-mori-89）", "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8", "failures": 39}
+{"at": "2026-11-29T10:02:46+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-174", "label": "天皇寺（kagawa-88shikokuhenro-174）", "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会", "failures": 7}
+{"at": "2026-11-29T10:02:46+09:00", "result": "ok", "key": "kagawa-city-500", "label": "城山不動の滝（kagawa-city-500）"}
+{"at": "2026-11-29T10:02:46+09:00", "result": "ok", "key": "kagawa-city-502", "label": "西行法師の道（kagawa-city-502）"}
+{"at": "2026-11-29T10:02:46+09:00", "result": "ok", "key": "kagawa-city-55", "label": "琴弾八幡宮（kagawa-city-55）"}
+{"at": "2026-11-29T10:02:46+09:00", "result": "ok", "key": "kagawa-city-61", "label": "観音寺市ちょうさ会館（kagawa-city-61）"}
