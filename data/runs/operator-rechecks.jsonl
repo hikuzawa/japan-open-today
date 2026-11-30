@@ -343,3 +343,12 @@
 {"at": "2026-11-29T10:02:46+09:00", "result": "ok", "key": "kagawa-city-502", "label": "西行法師の道（kagawa-city-502）"}
 {"at": "2026-11-29T10:02:46+09:00", "result": "ok", "key": "kagawa-city-55", "label": "琴弾八幡宮（kagawa-city-55）"}
 {"at": "2026-11-29T10:02:46+09:00", "result": "ok", "key": "kagawa-city-61", "label": "観音寺市ちょうさ会館（kagawa-city-61）"}
+{"at": "2026-11-30T10:48:16+09:00", "result": "fail", "key": "kagawa-tamamo", "label": "高松城跡 玉藻公園（kagawa-tamamo）", "reason": "根拠の引用がページに無い: 史跡高松城跡(高松市立玉藻公園) … Copyright © Takamatsu", "failures": 42}
+{"at": "2026-11-30T10:48:16+09:00", "result": "fail", "key": "kagawa-88shikokuhenro", "label": "屋島寺（kagawa-88shikokuhenro）", "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会", "failures": 8}
+{"at": "2026-11-30T10:48:16+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-245", "label": "根香寺（kagawa-88shikokuhenro-245）", "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会", "failures": 8}
+{"at": "2026-11-30T10:48:16+09:00", "result": "fail", "key": "kagawa-mannou-mori-89", "label": "香川県満濃池森林公園（kagawa-mannou-mori-89）", "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8", "failures": 40}
+{"at": "2026-11-30T10:48:16+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-174", "label": "天皇寺（kagawa-88shikokuhenro-174）", "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会", "failures": 8}
+{"at": "2026-11-30T10:48:16+09:00", "result": "ok", "key": "kagawa-city-64", "label": "豊浜八幡神社（kagawa-city-64）"}
+{"at": "2026-11-30T10:48:16+09:00", "result": "ok", "key": "kagawa-e-mikado-90", "label": "健康ふれあいの里（kagawa-e-mikado-90）"}
+{"at": "2026-11-30T10:48:16+09:00", "result": "fail", "key": "kagawa-hoshoin", "label": "宝生院のシンパク（kagawa-hoshoin）", "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える", "failures": 1}
+{"at": "2026-11-30T10:48:16+09:00", "result": "fail", "key": "kagawa-kenminhall", "label": "レクザムホール（kagawa-kenminhall）", "reason": "根拠の引用がページに無い: 指定管理者制度のもと、県民ホールの設置目的である「県民の文化振興を図ること」を念", "failures": 1}
