@@ -2,10 +2,13 @@
   "ci": true,
   "command": "crawl",
   "errors": [
+    "http://www.kenminhall.com/: robots.txt を取得できないため今回は巡回しない",
+    "http://www.kenminhall.com/visitors/ticket/: robots.txt を取得できないため今回は巡回しない",
+    "http://www.kenminhall.com/visitors/ticket/howto: robots.txt を取得できないため今回は巡回しない",
     "https://www.my-kagawa.jp/point/30: HTTP 404"
   ],
   "extraction_metrics": null,
-  "finished_at": "2026-11-30T01:47:22Z",
+  "finished_at": "2026-12-01T09:15:24Z",
   "llm": {
     "cached_calls": 0,
     "calls": 0,
@@ -16,17 +19,17 @@
   "service": "japan-open-today",
   "stages": {
     "crawl": {
-      "changed": 23,
+      "changed": 21,
       "daily_kinds_only": 12,
-      "errors": 1,
-      "fetched": 78,
-      "not_modified": 4,
-      "requests": 121,
-      "skipped_not_due": 239,
+      "errors": 4,
+      "fetched": 72,
+      "not_modified": 5,
+      "requests": 115,
+      "skipped_not_due": 241,
       "stale_cache": 0,
-      "unchanged": 59,
+      "unchanged": 56,
       "workers": 6
     }
   },
-  "started_at": "2026-11-30T01:46:19Z"
+  "started_at": "2026-12-01T09:13:33Z"
 }
