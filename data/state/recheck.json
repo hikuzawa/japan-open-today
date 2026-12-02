@@ -4,20 +4,20 @@
  },
  "kagawa-88shikokuhenro": {
   "failed_since": "2026-11-23",
-  "failures": 9,
-  "last_tried": "2026-12-01",
+  "failures": 10,
+  "last_tried": "2026-12-03",
   "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-88shikokuhenro-174": {
   "failed_since": "2026-11-23",
-  "failures": 9,
-  "last_tried": "2026-12-01",
+  "failures": 10,
+  "last_tried": "2026-12-03",
   "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-88shikokuhenro-245": {
   "failed_since": "2026-11-23",
-  "failures": 9,
-  "last_tried": "2026-12-01",
+  "failures": 10,
+  "last_tried": "2026-12-03",
   "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-benesse-house": {
@@ -145,8 +145,8 @@
  },
  "kagawa-hoshoin": {
   "failed_since": "2026-11-30",
-  "failures": 2,
-  "last_tried": "2026-12-01",
+  "failures": 3,
+  "last_tried": "2026-12-03",
   "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える"
  },
  "kagawa-ichiyaan": {
@@ -252,8 +252,8 @@
  },
  "kagawa-mannou-mori-89": {
   "failed_since": "2026-10-22",
-  "failures": 41,
-  "last_tried": "2026-12-01",
+  "failures": 42,
+  "last_tried": "2026-12-03",
   "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8"
  },
  "kagawa-manten-shodoshima": {
@@ -303,6 +303,18 @@
  },
  "kagawa-mitoyo-kanko": {
   "checked_on": "2026-12-01"
+ },
+ "kagawa-mitoyo-kanko-127": {
+  "checked_on": "2026-12-03"
+ },
+ "kagawa-mitoyo-kanko-128": {
+  "checked_on": "2026-12-03"
+ },
+ "kagawa-mitoyo-kanko-129": {
+  "checked_on": "2026-12-03"
+ },
+ "kagawa-mitoyo-kanko-131": {
+  "checked_on": "2026-12-03"
  },
  "kagawa-mitoyocs": {
   "checked_on": "2026-10-25"
@@ -645,8 +657,8 @@
  },
  "kagawa-tamamo": {
   "failed_since": "2026-10-13",
-  "failures": 43,
-  "last_tried": "2026-12-01",
+  "failures": 44,
+  "last_tried": "2026-12-03",
   "reason": "根拠の引用がページに無い: 史跡高松城跡(高松市立玉藻公園) … Copyright © Takamatsu"
  },
  "kagawa-tamurajinja": {
