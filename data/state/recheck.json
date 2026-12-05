@@ -4,20 +4,20 @@
  },
  "kagawa-88shikokuhenro": {
   "failed_since": "2026-11-23",
-  "failures": 11,
-  "last_tried": "2026-12-04",
+  "failures": 12,
+  "last_tried": "2026-12-05",
   "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-88shikokuhenro-174": {
   "failed_since": "2026-11-23",
-  "failures": 11,
-  "last_tried": "2026-12-04",
+  "failures": 12,
+  "last_tried": "2026-12-05",
   "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-88shikokuhenro-245": {
   "failed_since": "2026-11-23",
-  "failures": 11,
-  "last_tried": "2026-12-04",
+  "failures": 12,
+  "last_tried": "2026-12-05",
   "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-benesse-house": {
@@ -145,8 +145,8 @@
  },
  "kagawa-hoshoin": {
   "failed_since": "2026-11-30",
-  "failures": 4,
-  "last_tried": "2026-12-04",
+  "failures": 5,
+  "last_tried": "2026-12-05",
   "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える"
  },
  "kagawa-ichiyaan": {
@@ -252,8 +252,8 @@
  },
  "kagawa-mannou-mori-89": {
   "failed_since": "2026-10-22",
-  "failures": 43,
-  "last_tried": "2026-12-04",
+  "failures": 44,
+  "last_tried": "2026-12-05",
   "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8"
  },
  "kagawa-manten-shodoshima": {
@@ -556,6 +556,9 @@
  "kagawa-sanuki": {
   "checked_on": "2026-10-10"
  },
+ "kagawa-sanuki-191": {
+  "checked_on": "2026-12-05"
+ },
  "kagawa-sanuki-airport-park": {
   "checked_on": "2026-11-13"
  },
@@ -591,6 +594,9 @@
  },
  "kagawa-shidoji": {
   "checked_on": "2026-11-16"
+ },
+ "kagawa-shikoku-cable": {
+  "checked_on": "2026-12-05"
  },
  "kagawa-shikoku88-6869": {
   "checked_on": "2026-10-10"
@@ -669,8 +675,8 @@
  },
  "kagawa-tamamo": {
   "failed_since": "2026-10-13",
-  "failures": 45,
-  "last_tried": "2026-12-04",
+  "failures": 46,
+  "last_tried": "2026-12-05",
   "reason": "根拠の引用がページに無い: 史跡高松城跡(高松市立玉藻公園) … Copyright © Takamatsu"
  },
  "kagawa-tamurajinja": {
@@ -688,6 +694,9 @@
  "kagawa-tonosho-shokokai": {
   "checked_on": "2026-11-20"
  },
+ "kagawa-town-104": {
+  "checked_on": "2026-12-05"
+ },
  "kagawa-town-3006": {
   "checked_on": "2026-11-20"
  },
@@ -699,6 +708,9 @@
  },
  "kagawa-town-314": {
   "checked_on": "2026-11-21"
+ },
+ "kagawa-town-375": {
+  "checked_on": "2026-12-05"
  },
  "kagawa-town-446": {
   "checked_on": "2026-11-21"

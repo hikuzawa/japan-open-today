@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-04",
+  "today": "2026-12-05",
   "spots": [
     {
       "spot_id": "ritsurin",
@@ -464,13 +464,13 @@
         "fees",
         "reservation_required"
       ],
-      "today": "open",
+      "today": "closed",
       "today_reasons": [
-        "regular_hours"
+        "weekly_closed"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "closed": 2,
+        "open": 5
       }
     },
     {
@@ -500,7 +500,7 @@
       "spot_id": "kenminhall",
       "name": "レクザムホール",
       "spot_type": "gated",
-      "settled": false,
+      "settled": true,
       "fields": [
         "hours",
         "closures",
@@ -511,13 +511,12 @@
         "fees",
         "reservation_required"
       ],
-      "today": "unknown",
+      "today": "open",
       "today_reasons": [
-        "stale_source",
         "regular_hours"
       ],
       "week": {
-        "unknown": 7
+        "open": 7
       }
     },
     {
@@ -700,7 +699,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "regular_hours"
+        "weekly_closed"
       ],
       "week": {
         "unknown": 7
@@ -1027,7 +1026,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "regular_hours"
+        "no_data"
       ],
       "week": {
         "unknown": 7
@@ -1273,7 +1272,7 @@
       "spot_id": "p2788",
       "name": "恋人の聖地",
       "spot_type": "gated",
-      "settled": true,
+      "settled": false,
       "fields": [
         "hours",
         "closures",
@@ -1284,13 +1283,13 @@
         "fees",
         "reservation_required"
       ],
-      "today": "open",
+      "today": "unknown",
       "today_reasons": [
-        "regular_hours"
+        "no_data"
       ],
       "week": {
-        "open": 4,
         "unknown": 2,
+        "open": 4,
         "closed": 1
       }
     },
@@ -1487,7 +1486,7 @@
       "spot_id": "jb-honshi",
       "name": "瀬戸大橋",
       "spot_type": "gated",
-      "settled": true,
+      "settled": false,
       "fields": [
         "hours",
         "address",
@@ -1498,13 +1497,13 @@
         "closures",
         "fees"
       ],
-      "today": "open",
+      "today": "unknown",
       "today_reasons": [
-        "regular_hours"
+        "no_data"
       ],
       "week": {
-        "open": 5,
-        "unknown": 2
+        "unknown": 2,
+        "open": 5
       }
     },
     {
@@ -3021,7 +3020,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "no_data"
+        "regular_hours"
       ],
       "week": {
         "unknown": 7
@@ -4071,7 +4070,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "regular_hours"
+        "weekly_closed"
       ],
       "week": {
         "unknown": 7
@@ -4991,7 +4990,7 @@
       "spot_id": "marugame-happylife-112",
       "name": "塩飽勤番所跡",
       "spot_type": "gated",
-      "settled": true,
+      "settled": false,
       "fields": [
         "hours",
         "closures",
@@ -5002,13 +5001,13 @@
       "missing": [
         "reservation_required"
       ],
-      "today": "open",
+      "today": "unknown",
       "today_reasons": [
+        "stale_source",
         "regular_hours"
       ],
       "week": {
-        "open": 6,
-        "closed": 1
+        "unknown": 7
       }
     },
     {
@@ -6601,13 +6600,13 @@
     "reservation_required": 52
   },
   "states": {
-    "unknown": 183,
-    "open": 97,
-    "closed": 1
+    "unknown": 185,
+    "open": 94,
+    "closed": 2
   },
   "unknown_reasons": {
     "stale_source": 46,
-    "no_data": 132,
+    "no_data": 134,
     "irregular_closed": 4,
     "rule_unsupported": 1
   }
