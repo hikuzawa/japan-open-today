@@ -403,3 +403,13 @@
 {"at": "2026-12-06T10:28:51+09:00", "result": "ok", "key": "kagawa-bansyouen", "label": "中津万象園・丸亀美術館（kagawa-bansyouen）"}
 {"at": "2026-12-06T10:28:51+09:00", "result": "ok", "key": "kagawa-city", "label": "菊池寛記念館（kagawa-city）"}
 {"at": "2026-12-06T10:28:51+09:00", "result": "ok", "key": "kagawa-city-2484", "label": "古代山城屋嶋城（kagawa-city-2484）"}
+{"at": "2026-12-07T10:43:40+09:00", "result": "fail", "key": "kagawa-tamamo", "label": "高松城跡 玉藻公園（kagawa-tamamo）", "reason": "根拠の引用がページに無い: 史跡高松城跡(高松市立玉藻公園) … Copyright © Takamatsu", "failures": 48}
+{"at": "2026-12-07T10:43:40+09:00", "result": "fail", "key": "kagawa-88shikokuhenro", "label": "屋島寺（kagawa-88shikokuhenro）", "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会", "failures": 14}
+{"at": "2026-12-07T10:43:40+09:00", "result": "fail", "key": "kagawa-hoshoin", "label": "宝生院のシンパク（kagawa-hoshoin）", "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える", "failures": 7}
+{"at": "2026-12-07T10:43:40+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-245", "label": "根香寺（kagawa-88shikokuhenro-245）", "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会", "failures": 14}
+{"at": "2026-12-07T10:43:40+09:00", "result": "fail", "key": "kagawa-mannou-mori-89", "label": "香川県満濃池森林公園（kagawa-mannou-mori-89）", "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8", "failures": 46}
+{"at": "2026-12-07T10:43:40+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-174", "label": "天皇寺（kagawa-88shikokuhenro-174）", "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会", "failures": 14}
+{"at": "2026-12-07T10:43:40+09:00", "result": "ok", "key": "kagawa-city-283", "label": "高松市石の民俗資料館（kagawa-city-283）"}
+{"at": "2026-12-07T10:43:40+09:00", "result": "ok", "key": "kagawa-city-284", "label": "高松市美術館（kagawa-city-284）"}
+{"at": "2026-12-07T10:43:40+09:00", "result": "ok", "key": "kagawa-city-505", "label": "高松市歴史資料館（kagawa-city-505）"}
+{"at": "2026-12-07T10:43:40+09:00", "result": "ok", "key": "kagawa-city-506", "label": "高松市讃岐国分寺跡資料館（kagawa-city-506）"}
