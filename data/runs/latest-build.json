@@ -3,7 +3,7 @@
   "command": "build",
   "errors": [],
   "extraction_metrics": null,
-  "finished_at": "2026-12-13T08:23:36Z",
+  "finished_at": "2026-12-14T08:53:55Z",
   "llm": {
     "cached_calls": 0,
     "calls": 0,
@@ -22,5 +22,5 @@
       "pages": 907
     }
   },
-  "started_at": "2026-12-13T08:23:32Z"
+  "started_at": "2026-12-14T08:53:52Z"
 }

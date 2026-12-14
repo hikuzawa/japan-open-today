@@ -1,11 +1,11 @@
 {
-  "accepted_at": "2026-12-13T08:24:20+00:00",
+  "accepted_at": "2026-12-14T08:54:43+00:00",
   "how": "passed",
   "metrics": {
     "unknown": {
-      "count": 70,
+      "count": 68,
       "total": 281,
-      "share": 0.24911
+      "share": 0.241993
     }
   }
 }
