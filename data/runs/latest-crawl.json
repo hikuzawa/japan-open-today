@@ -2,30 +2,10 @@
   "ci": true,
   "command": "crawl",
   "errors": [
-    "https://www.kankakei.co.jp/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.kankakei.co.jp/information/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.kankakei.co.jp/access/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.kankakei.co.jp/ropeway/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.mitoyo-kanko.com/spot/chichibugahama/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.mitoyo-kanko.com/access/: robots.txt を取得できないため今回は巡回しない",
-    "https://npo-wahaha.net/stm/: robots.txt を取得できないため今回は巡回しない",
-    "https://npo-wahaha.net/stm/info/: robots.txt を取得できないため今回は巡回しない",
-    "https://kyuman.art/: robots.txt を取得できないため今回は巡回しない",
-    "https://kyuman.art/guide/: robots.txt を取得できないため今回は巡回しない",
-    "https://kyuman.art/access/: robots.txt を取得できないため今回は巡回しない",
-    "https://kotohiki-kairo.co.jp/: robots.txt を取得できないため今回は巡回しない",
-    "https://kotohiki-kairo.co.jp/info/: robots.txt を取得できないため今回は巡回しない",
-    "https://kotohiki-kairo.co.jp/access/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.mitoyo-kanko.com/facility/fudonotaki-country-park/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.mitoyo-kanko.com/shishijimaisland/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.mitoyo-kanko.com/facility/kamonokoshi/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.my-kagawa.jp/point/30: HTTP 404",
-    "https://www.mitoyo-kanko.com/facility/awashimamuseum/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.mitoyo-kanko.com/facility/mtasahishinrinpark/: robots.txt を取得できないため今回は巡回しない",
-    "https://www.mitoyo-kanko.com/facility/togawadam/: robots.txt を取得できないため今回は巡回しない"
+    "https://www.my-kagawa.jp/point/30: HTTP 404"
   ],
   "extraction_metrics": null,
-  "finished_at": "2026-12-14T08:53:43Z",
+  "finished_at": "2026-12-15T14:54:29Z",
   "llm": {
     "cached_calls": 0,
     "calls": 0,
@@ -36,17 +16,17 @@
   "service": "japan-open-today",
   "stages": {
     "crawl": {
-      "changed": 12,
-      "daily_kinds_only": 13,
-      "errors": 21,
-      "fetched": 66,
-      "not_modified": 6,
-      "requests": 109,
-      "skipped_not_due": 225,
+      "changed": 17,
+      "daily_kinds_only": 12,
+      "errors": 1,
+      "fetched": 88,
+      "not_modified": 7,
+      "requests": 135,
+      "skipped_not_due": 226,
       "stale_cache": 0,
-      "unchanged": 60,
+      "unchanged": 78,
       "workers": 6
     }
   },
-  "started_at": "2026-12-14T08:52:23Z"
+  "started_at": "2026-12-15T14:53:20Z"
 }

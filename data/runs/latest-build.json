@@ -3,7 +3,7 @@
   "command": "build",
   "errors": [],
   "extraction_metrics": null,
-  "finished_at": "2026-12-14T08:53:55Z",
+  "finished_at": "2026-12-15T14:54:42Z",
   "llm": {
     "cached_calls": 0,
     "calls": 0,
@@ -16,11 +16,11 @@
     "build": {
       "files": 915,
       "lastmod_added": 0,
-      "lastmod_changed": 6,
-      "lastmod_kept": 885,
+      "lastmod_changed": 15,
+      "lastmod_kept": 876,
       "lastmod_relearned": 0,
       "pages": 907
     }
   },
-  "started_at": "2026-12-14T08:53:52Z"
+  "started_at": "2026-12-15T14:54:38Z"
 }
