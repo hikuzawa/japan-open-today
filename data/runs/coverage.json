@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-17",
+  "today": "2026-12-18",
   "spots": [
     {
       "spot_id": "ritsurin",
@@ -346,13 +346,13 @@
         "phone",
         "reservation_required"
       ],
-      "today": "closed",
+      "today": "open",
       "today_reasons": [
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
-        "closed": 1,
-        "open": 6
+        "open": 6,
+        "closed": 1
       }
     },
     {
@@ -1613,13 +1613,13 @@
       "missing": [
         "reservation_required"
       ],
-      "today": "closed",
+      "today": "open",
       "today_reasons": [
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
-        "closed": 3,
-        "open": 4
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -1662,7 +1662,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
         "unknown": 7
@@ -1821,13 +1821,13 @@
         "reservation_required"
       ],
       "missing": [],
-      "today": "closed",
+      "today": "open",
       "today_reasons": [
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
-        "closed": 2,
-        "open": 5
+        "open": 5,
+        "closed": 2
       }
     },
     {
@@ -3593,13 +3593,13 @@
         "fees",
         "reservation_required"
       ],
-      "today": "closed",
+      "today": "open",
       "today_reasons": [
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
-        "closed": 5,
-        "open": 2
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -3843,7 +3843,7 @@
       "spot_id": "karokaro",
       "name": "讃岐漆芸美術館",
       "spot_type": "gated",
-      "settled": true,
+      "settled": false,
       "fields": [
         "closures",
         "address",
@@ -3854,13 +3854,13 @@
         "hours",
         "fees"
       ],
-      "today": "closed",
+      "today": "unknown",
       "today_reasons": [
-        "weekly_closed"
+        "no_data"
       ],
       "week": {
-        "closed": 1,
-        "unknown": 6
+        "unknown": 6,
+        "closed": 1
       }
     },
     {
@@ -4023,8 +4023,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "open": 1,
+        "closed": 6
       }
     },
     {
@@ -4372,7 +4372,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "no_data"
+        "regular_hours"
       ],
       "week": {
         "unknown": 7
@@ -6599,13 +6599,13 @@
     "reservation_required": 52
   },
   "states": {
-    "unknown": 184,
-    "open": 91,
-    "closed": 6
+    "unknown": 185,
+    "open": 95,
+    "closed": 1
   },
   "unknown_reasons": {
     "stale_source": 48,
-    "no_data": 131,
+    "no_data": 132,
     "irregular_closed": 4,
     "rule_unsupported": 1
   }
