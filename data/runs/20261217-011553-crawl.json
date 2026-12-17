@@ -1,0 +1,32 @@
+{
+  "ci": true,
+  "command": "crawl",
+  "errors": [
+    "https://www.my-kagawa.jp/point/30: HTTP 404"
+  ],
+  "extraction_metrics": null,
+  "finished_at": "2026-12-17T01:16:11Z",
+  "llm": {
+    "cached_calls": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "notes": [],
+  "service": "japan-open-today",
+  "stages": {
+    "crawl": {
+      "changed": 0,
+      "daily_kinds_only": 23,
+      "errors": 1,
+      "fetched": 21,
+      "not_modified": 2,
+      "requests": 45,
+      "skipped_not_due": 262,
+      "stale_cache": 0,
+      "unchanged": 23,
+      "workers": 6
+    }
+  },
+  "started_at": "2026-12-17T01:15:53Z"
+}
