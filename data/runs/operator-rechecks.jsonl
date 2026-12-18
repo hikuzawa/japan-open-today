@@ -524,3 +524,12 @@
 {"at": "2026-12-18T08:21:18+09:00", "result": "ok", "key": "kagawa-goldtower", "label": "ゴールドタワー（kagawa-goldtower）"}
 {"at": "2026-12-18T08:21:18+09:00", "result": "ok", "key": "kagawa-hiragagennai", "label": "平賀源内旧邸（kagawa-hiragagennai）"}
 {"at": "2026-12-18T08:21:18+09:00", "result": "ok", "key": "kagawa-jb-honshi", "label": "瀬戸大橋（kagawa-jb-honshi）"}
+{"at": "2026-12-19T08:20:38+09:00", "result": "fail", "key": "kagawa-88shikokuhenro", "label": "屋島寺（kagawa-88shikokuhenro）", "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会", "failures": 26}
+{"at": "2026-12-19T08:20:38+09:00", "result": "fail", "key": "kagawa-hoshoin", "label": "宝生院のシンパク（kagawa-hoshoin）", "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える", "failures": 19}
+{"at": "2026-12-19T08:20:38+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-245", "label": "根香寺（kagawa-88shikokuhenro-245）", "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会", "failures": 26}
+{"at": "2026-12-19T08:20:38+09:00", "result": "fail", "key": "kagawa-mannou-mori-89", "label": "香川県満濃池森林公園（kagawa-mannou-mori-89）", "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8", "failures": 58}
+{"at": "2026-12-19T08:20:38+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-174", "label": "天皇寺（kagawa-88shikokuhenro-174）", "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会", "failures": 26}
+{"at": "2026-12-19T08:20:38+09:00", "result": "ok", "key": "kagawa-kankakei", "label": "寒霞渓（kagawa-kankakei）"}
+{"at": "2026-12-19T08:20:38+09:00", "result": "ok", "key": "kagawa-kawashima-af", "label": "川島猛アートファクトリー（kagawa-kawashima-af）"}
+{"at": "2026-12-19T08:20:38+09:00", "result": "ok", "key": "kagawa-kinashi-bonsai", "label": "鬼無植木盆栽センター（kagawa-kinashi-bonsai）"}
+{"at": "2026-12-19T08:20:38+09:00", "result": "ok", "key": "kagawa-kmuseum", "label": "香川県立ミュージアム（kagawa-kmuseum）"}
