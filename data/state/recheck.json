@@ -4,20 +4,20 @@
  },
  "kagawa-88shikokuhenro": {
   "failed_since": "2026-11-23",
-  "failures": 27,
-  "last_tried": "2026-12-20",
+  "failures": 28,
+  "last_tried": "2026-12-21",
   "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-88shikokuhenro-174": {
   "failed_since": "2026-11-23",
-  "failures": 27,
-  "last_tried": "2026-12-20",
+  "failures": 28,
+  "last_tried": "2026-12-21",
   "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-88shikokuhenro-245": {
   "failed_since": "2026-11-23",
-  "failures": 27,
-  "last_tried": "2026-12-20",
+  "failures": 28,
+  "last_tried": "2026-12-21",
   "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-bansyouen": {
@@ -184,8 +184,8 @@
  },
  "kagawa-hoshoin": {
   "failed_since": "2026-11-30",
-  "failures": 20,
-  "last_tried": "2026-12-20",
+  "failures": 21,
+  "last_tried": "2026-12-21",
   "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える"
  },
  "kagawa-ichiyaan": {
@@ -291,7 +291,7 @@
   "checked_on": "2026-12-20"
  },
  "kagawa-livemax-resort": {
-  "checked_on": "2026-10-03"
+  "checked_on": "2026-12-21"
  },
  "kagawa-love-marugame": {
   "checked_on": "2026-10-21"
@@ -304,12 +304,12 @@
  },
  "kagawa-mannou-mori-89": {
   "failed_since": "2026-10-22",
-  "failures": 59,
-  "last_tried": "2026-12-20",
+  "failures": 60,
+  "last_tried": "2026-12-21",
   "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8"
  },
  "kagawa-manten-shodoshima": {
-  "checked_on": "2026-10-03"
+  "checked_on": "2026-12-21"
  },
  "kagawa-marugame-happylife": {
   "checked_on": "2026-10-22"
@@ -336,7 +336,7 @@
   "checked_on": "2026-10-31"
  },
  "kagawa-marukin": {
-  "checked_on": "2026-10-03"
+  "checked_on": "2026-12-21"
  },
  "kagawa-michi-no-eki": {
   "checked_on": "2026-12-10"
@@ -351,7 +351,7 @@
   "checked_on": "2026-11-01"
  },
  "kagawa-mimoca": {
-  "checked_on": "2026-10-03"
+  "checked_on": "2026-12-21"
  },
  "kagawa-mineyama-park": {
   "checked_on": "2026-11-01"

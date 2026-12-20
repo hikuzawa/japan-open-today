@@ -3,10 +3,11 @@
   "command": "crawl",
   "errors": [
     "https://www.my-kagawa.jp/point/308: HTTP 404",
-    "https://www.my-kagawa.jp/point/30: HTTP 404"
+    "https://www.my-kagawa.jp/point/30: HTTP 404",
+    "http://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/sanuki.html: HTTP 404"
   ],
   "extraction_metrics": null,
-  "finished_at": "2026-12-19T22:54:47Z",
+  "finished_at": "2026-12-20T23:02:48Z",
   "llm": {
     "cached_calls": 0,
     "calls": 0,
@@ -17,17 +18,17 @@
   "service": "japan-open-today",
   "stages": {
     "crawl": {
-      "changed": 12,
+      "changed": 17,
       "daily_kinds_only": 13,
-      "errors": 2,
-      "fetched": 257,
-      "not_modified": 12,
-      "requests": 316,
-      "skipped_not_due": 63,
+      "errors": 3,
+      "fetched": 105,
+      "not_modified": 5,
+      "requests": 160,
+      "skipped_not_due": 209,
       "stale_cache": 0,
-      "unchanged": 257,
+      "unchanged": 93,
       "workers": 6
     }
   },
-  "started_at": "2026-12-19T22:44:02Z"
+  "started_at": "2026-12-20T23:01:29Z"
 }
