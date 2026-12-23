@@ -5,14 +5,17 @@
     "https://www.pref.kagawa.lg.jp/kmuseum/: HTTP 404",
     "https://www.pref.kagawa.lg.jp/cgi-bin/page/list.php?tpl_type=2&dept_code=&page_type=4&tpl_id=&dir=%2Fkmuseum%2F&link_page_id=15840: robots.txt により拒否",
     "https://www.pref.kagawa.lg.jp/kmuseum/kmuseum/riyou/kfvn.html: HTTP 404",
-    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/list1.html: robots.txt 503: 今回は巡回しない",
+    "http://www.pref.kagawa.lg.jp/higashiyama/: HTTP 503",
+    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/information.html: HTTP 503",
+    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/access.html: HTTP 503",
+    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/list1.html: HTTP 503",
     "https://www.my-kagawa.jp/point/308: HTTP 404",
     "https://www.pref.kagawa.lg.jp/setorekishi/: HTTP 404",
     "https://www.my-kagawa.jp/point/30: HTTP 404",
     "http://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/sanuki.html: HTTP 404"
   ],
   "extraction_metrics": null,
-  "finished_at": "2026-12-22T01:58:15Z",
+  "finished_at": "2026-12-23T00:11:02Z",
   "llm": {
     "cached_calls": 0,
     "calls": 0,
@@ -23,17 +26,17 @@
   "service": "japan-open-today",
   "stages": {
     "crawl": {
-      "changed": 17,
-      "daily_kinds_only": 12,
-      "errors": 8,
-      "fetched": 90,
-      "not_modified": 1,
-      "requests": 138,
-      "skipped_not_due": 227,
+      "changed": 15,
+      "daily_kinds_only": 13,
+      "errors": 11,
+      "fetched": 80,
+      "not_modified": 2,
+      "requests": 136,
+      "skipped_not_due": 230,
       "stale_cache": 0,
-      "unchanged": 74,
+      "unchanged": 67,
       "workers": 6
     }
   },
-  "started_at": "2026-12-22T01:57:04Z"
+  "started_at": "2026-12-23T00:08:14Z"
 }

@@ -560,3 +560,12 @@
 {"at": "2026-12-22T10:59:09+09:00", "result": "ok", "key": "kagawa-nagarestudio", "label": "NAGARE（kagawa-nagarestudio）"}
 {"at": "2026-12-22T10:59:09+09:00", "result": "ok", "key": "kagawa-newreomaworld", "label": "ニューレオマワールド（kagawa-newreomaworld）"}
 {"at": "2026-12-22T10:59:09+09:00", "result": "ok", "key": "kagawa-nishino-kinryo", "label": "【施設見学】金陵の郷（kagawa-nishino-kinryo）"}
+{"at": "2026-12-23T09:11:56+09:00", "result": "fail", "key": "kagawa-88shikokuhenro", "label": "屋島寺（kagawa-88shikokuhenro）", "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会", "failures": 30}
+{"at": "2026-12-23T09:11:56+09:00", "result": "fail", "key": "kagawa-hoshoin", "label": "宝生院のシンパク（kagawa-hoshoin）", "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える", "failures": 23}
+{"at": "2026-12-23T09:11:56+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-245", "label": "根香寺（kagawa-88shikokuhenro-245）", "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会", "failures": 30}
+{"at": "2026-12-23T09:11:56+09:00", "result": "fail", "key": "kagawa-mannou-mori-89", "label": "香川県満濃池森林公園（kagawa-mannou-mori-89）", "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8", "failures": 62}
+{"at": "2026-12-23T09:11:56+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-174", "label": "天皇寺（kagawa-88shikokuhenro-174）", "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会", "failures": 30}
+{"at": "2026-12-23T09:11:56+09:00", "result": "ok", "key": "kagawa-npo-wahaha", "label": "讃岐おもちゃ美術館（kagawa-npo-wahaha）"}
+{"at": "2026-12-23T09:11:56+09:00", "result": "ok", "key": "kagawa-olive-bus", "label": "小豆島オリーブバス（kagawa-olive-bus）"}
+{"at": "2026-12-23T09:11:56+09:00", "result": "ok", "key": "kagawa-olive-pk", "label": "サン・オリーブ温泉（道の駅「小豆島オリーブ公園」内）（kagawa-olive-pk）"}
+{"at": "2026-12-23T09:11:56+09:00", "result": "ok", "key": "kagawa-olive-pk-357", "label": "小豆島オートビレッジYOSHIDAふるさと交流館・吉田温泉（kagawa-olive-pk-357）"}
