@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-24",
+  "today": "2026-12-25",
   "spots": [
     {
       "spot_id": "ritsurin",
@@ -304,8 +304,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -335,7 +335,7 @@
       "spot_id": "npo-wahaha",
       "name": "讃岐おもちゃ美術館",
       "spot_type": "gated",
-      "settled": true,
+      "settled": false,
       "fields": [
         "hours",
         "closures",
@@ -346,13 +346,13 @@
         "phone",
         "reservation_required"
       ],
-      "today": "closed",
+      "today": "unknown",
       "today_reasons": [
-        "weekly_closed"
+        "stale_source",
+        "regular_hours"
       ],
       "week": {
-        "closed": 3,
-        "open": 4
+        "unknown": 7
       }
     },
     {
@@ -446,8 +446,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -470,8 +470,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -517,8 +517,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -634,8 +634,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -658,8 +658,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -775,8 +775,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -915,8 +915,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -939,8 +939,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -1406,13 +1406,12 @@
       "missing": [
         "reservation_required"
       ],
-      "today": "open",
+      "today": "closed",
       "today_reasons": [
-        "regular_hours"
+        "annual_closed"
       ],
       "week": {
-        "open": 1,
-        "closed": 6
+        "closed": 7
       }
     },
     {
@@ -1560,7 +1559,7 @@
       "spot_id": "kotohiki-kairo",
       "name": "琴弾廻廊",
       "spot_type": "gated",
-      "settled": true,
+      "settled": false,
       "fields": [
         "hours",
         "closures",
@@ -1571,12 +1570,13 @@
         "fees",
         "reservation_required"
       ],
-      "today": "open",
+      "today": "unknown",
       "today_reasons": [
+        "stale_source",
         "regular_hours"
       ],
       "week": {
-        "open": 7
+        "unknown": 7
       }
     },
     {
@@ -1617,13 +1617,13 @@
       "missing": [
         "reservation_required"
       ],
-      "today": "closed",
+      "today": "open",
       "today_reasons": [
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
-        "closed": 3,
-        "open": 4
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -1666,7 +1666,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
         "unknown": 7
@@ -1825,13 +1825,13 @@
         "reservation_required"
       ],
       "missing": [],
-      "today": "closed",
+      "today": "open",
       "today_reasons": [
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
-        "closed": 2,
-        "open": 5
+        "open": 5,
+        "closed": 2
       }
     },
     {
@@ -2015,8 +2015,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -3600,7 +3600,6 @@
       ],
       "today": "closed",
       "today_reasons": [
-        "weekly_closed",
         "annual_closed"
       ],
       "week": {
@@ -3627,8 +3626,8 @@
         "no_data"
       ],
       "week": {
-        "unknown": 5,
-        "closed": 2
+        "unknown": 4,
+        "closed": 3
       }
     },
     {
@@ -3698,8 +3697,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -3794,8 +3793,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 6,
-        "closed": 1
+        "open": 5,
+        "closed": 2
       }
     },
     {
@@ -3848,7 +3847,7 @@
       "spot_id": "karokaro",
       "name": "讃岐漆芸美術館",
       "spot_type": "gated",
-      "settled": true,
+      "settled": false,
       "fields": [
         "closures",
         "address",
@@ -3859,13 +3858,13 @@
         "hours",
         "fees"
       ],
-      "today": "closed",
+      "today": "unknown",
       "today_reasons": [
-        "weekly_closed"
+        "no_data"
       ],
       "week": {
-        "closed": 1,
-        "unknown": 6
+        "unknown": 6,
+        "closed": 1
       }
     },
     {
@@ -3911,8 +3910,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -3935,8 +3934,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -4052,8 +4051,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -4100,8 +4099,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -4146,8 +4145,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -4170,8 +4169,8 @@
         "no_data"
       ],
       "week": {
-        "unknown": 4,
-        "closed": 3
+        "unknown": 3,
+        "closed": 4
       }
     },
     {
@@ -4217,8 +4216,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -4240,8 +4239,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -4358,8 +4357,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -4380,7 +4379,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "no_data"
+        "regular_hours"
       ],
       "week": {
         "unknown": 7
@@ -4429,8 +4428,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -4453,8 +4452,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -4548,8 +4547,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4595,8 +4594,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -4805,8 +4804,8 @@
         "no_data"
       ],
       "week": {
-        "unknown": 5,
-        "closed": 2
+        "unknown": 4,
+        "closed": 3
       }
     },
     {
@@ -4875,8 +4874,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -5063,8 +5062,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -5087,8 +5086,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -5111,8 +5110,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -5134,8 +5133,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -5206,8 +5205,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 5,
-        "closed": 2
+        "open": 4,
+        "closed": 3
       }
     },
     {
@@ -5253,8 +5252,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "open": 1,
+        "closed": 6
       }
     },
     {
@@ -6612,13 +6611,13 @@
     "reservation_required": 52
   },
   "states": {
-    "unknown": 186,
+    "unknown": 189,
     "open": 88,
-    "closed": 7
+    "closed": 4
   },
   "unknown_reasons": {
-    "stale_source": 50,
-    "no_data": 131,
+    "stale_source": 52,
+    "no_data": 132,
     "irregular_closed": 4,
     "rule_unsupported": 1
   }

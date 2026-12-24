@@ -4,20 +4,20 @@
  },
  "kagawa-88shikokuhenro": {
   "failed_since": "2026-11-23",
-  "failures": 31,
-  "last_tried": "2026-12-24",
+  "failures": 32,
+  "last_tried": "2026-12-25",
   "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-88shikokuhenro-174": {
   "failed_since": "2026-11-23",
-  "failures": 31,
-  "last_tried": "2026-12-24",
+  "failures": 32,
+  "last_tried": "2026-12-25",
   "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-88shikokuhenro-245": {
   "failed_since": "2026-11-23",
-  "failures": 31,
-  "last_tried": "2026-12-24",
+  "failures": 32,
+  "last_tried": "2026-12-25",
   "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会"
  },
  "kagawa-bansyouen": {
@@ -184,8 +184,8 @@
  },
  "kagawa-hoshoin": {
   "failed_since": "2026-11-30",
-  "failures": 24,
-  "last_tried": "2026-12-24",
+  "failures": 25,
+  "last_tried": "2026-12-25",
   "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える"
  },
  "kagawa-ichiyaan": {
@@ -204,7 +204,7 @@
   "checked_on": "2026-12-18"
  },
  "kagawa-jumbo-ferry": {
-  "checked_on": "2026-10-07"
+  "checked_on": "2026-12-25"
  },
  "kagawa-kagawa-konzouji": {
   "checked_on": "2026-10-18"
@@ -304,8 +304,8 @@
  },
  "kagawa-mannou-mori-89": {
   "failed_since": "2026-10-22",
-  "failures": 63,
-  "last_tried": "2026-12-24",
+  "failures": 64,
+  "last_tried": "2026-12-25",
   "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8"
  },
  "kagawa-manten-shodoshima": {
@@ -477,7 +477,7 @@
   "checked_on": "2026-11-05"
  },
  "kagawa-p2788": {
-  "checked_on": "2026-10-07"
+  "checked_on": "2026-12-25"
  },
  "kagawa-p281": {
   "checked_on": "2026-11-05"
@@ -507,7 +507,7 @@
   "checked_on": "2026-11-07"
  },
  "kagawa-p309": {
-  "checked_on": "2026-10-07"
+  "checked_on": "2026-12-25"
  },
  "kagawa-p312": {
   "checked_on": "2026-11-07"
@@ -531,7 +531,7 @@
   "checked_on": "2026-11-08"
  },
  "kagawa-p3639": {
-  "checked_on": "2026-10-07"
+  "checked_on": "2026-12-25"
  },
  "kagawa-p3832": {
   "checked_on": "2026-10-08"
@@ -781,11 +781,9 @@
  },
  "kagawa-tamamo": {
   "failed_since": "2026-10-13",
-  "failures": 58,
-  "last_tried": "2026-12-18",
-  "reason": "根拠の引用がページに無い: 史跡高松城跡(高松市立玉藻公園) … Copyright © Takamatsu",
-  "waiting_reason": "robots.txt で根拠のページを取得できない",
-  "waiting_since": "2026-12-18"
+  "failures": 59,
+  "last_tried": "2026-12-25",
+  "reason": "根拠の引用がページに無い: 史跡高松城跡(高松市立玉藻公園) … Copyright © Takamatsu"
  },
  "kagawa-tamurajinja": {
   "checked_on": "2026-11-20"
