@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-26",
+  "today": "2026-12-27",
   "spots": [
     {
       "spot_id": "ritsurin",
@@ -351,8 +351,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -517,8 +517,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -536,13 +536,13 @@
         "phone",
         "reservation_required"
       ],
-      "today": "open",
+      "today": "closed",
       "today_reasons": [
-        "regular_hours"
+        "weekly_closed"
       ],
       "week": {
-        "open": 6,
-        "closed": 1
+        "closed": 1,
+        "open": 6
       }
     },
     {
@@ -629,13 +629,13 @@
       "missing": [
         "fees"
       ],
-      "today": "open",
+      "today": "closed",
       "today_reasons": [
-        "regular_hours"
+        "weekly_closed"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "closed": 6,
+        "open": 1
       }
     },
     {
@@ -658,8 +658,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -676,13 +676,13 @@
         "reservation_required"
       ],
       "missing": [],
-      "today": "open",
+      "today": "closed",
       "today_reasons": [
-        "regular_hours"
+        "weekly_closed"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "closed": 4,
+        "open": 3
       }
     },
     {
@@ -702,7 +702,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "weekly_closed"
+        "regular_hours"
       ],
       "week": {
         "unknown": 7
@@ -775,8 +775,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "open": 1,
+        "closed": 6
       }
     },
     {
@@ -915,8 +915,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -1242,7 +1242,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "regular_hours"
+        "annual_closed"
       ],
       "week": {
         "unknown": 7
@@ -1411,8 +1411,8 @@
         "annual_closed"
       ],
       "week": {
-        "closed": 6,
-        "open": 1
+        "closed": 5,
+        "open": 2
       }
     },
     {
@@ -1477,13 +1477,13 @@
         "fees",
         "reservation_required"
       ],
-      "today": "open",
+      "today": "closed",
       "today_reasons": [
-        "regular_hours"
+        "weekly_closed"
       ],
       "week": {
-        "open": 6,
-        "closed": 1
+        "closed": 1,
+        "open": 6
       }
     },
     {
@@ -2015,8 +2015,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -3024,7 +3024,7 @@
       "today": "unknown",
       "today_reasons": [
         "stale_source",
-        "regular_hours"
+        "no_data"
       ],
       "week": {
         "unknown": 7
@@ -3518,7 +3518,7 @@
       "spot_id": "p308",
       "name": "高見山展望台",
       "spot_type": "open_air",
-      "settled": true,
+      "settled": false,
       "fields": [
         "address",
         "phone"
@@ -3531,6 +3531,7 @@
       ],
       "today": "unknown",
       "today_reasons": [
+        "stale_source",
         "no_data"
       ],
       "week": {
@@ -3626,8 +3627,8 @@
         "no_data"
       ],
       "week": {
-        "unknown": 3,
-        "closed": 4
+        "unknown": 2,
+        "closed": 5
       }
     },
     {
@@ -3697,8 +3698,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -3793,8 +3794,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 4,
-        "closed": 3
+        "open": 3,
+        "closed": 4
       }
     },
     {
@@ -3910,8 +3911,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -3934,8 +3935,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4028,7 +4029,8 @@
         "annual_closed"
       ],
       "week": {
-        "closed": 7
+        "closed": 6,
+        "open": 1
       }
     },
     {
@@ -4051,8 +4053,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "open": 1,
+        "closed": 6
       }
     },
     {
@@ -4099,8 +4101,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4145,8 +4147,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "open": 1,
+        "closed": 6
       }
     },
     {
@@ -4169,8 +4171,8 @@
         "no_data"
       ],
       "week": {
-        "unknown": 2,
-        "closed": 5
+        "unknown": 1,
+        "closed": 6
       }
     },
     {
@@ -4216,8 +4218,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4239,8 +4241,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4357,8 +4359,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4428,8 +4430,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4452,8 +4454,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4542,13 +4544,12 @@
       "missing": [
         "reservation_required"
       ],
-      "today": "open",
+      "today": "closed",
       "today_reasons": [
-        "regular_hours"
+        "weekly_closed"
       ],
       "week": {
-        "open": 1,
-        "closed": 6
+        "closed": 7
       }
     },
     {
@@ -4594,8 +4595,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -4804,8 +4805,8 @@
         "no_data"
       ],
       "week": {
-        "unknown": 3,
-        "closed": 4
+        "unknown": 2,
+        "closed": 5
       }
     },
     {
@@ -4874,8 +4875,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "open": 1,
+        "closed": 6
       }
     },
     {
@@ -5062,8 +5063,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -5086,8 +5087,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "open": 1,
+        "closed": 6
       }
     },
     {
@@ -5110,8 +5111,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 2,
-        "closed": 5
+        "open": 1,
+        "closed": 6
       }
     },
     {
@@ -5205,8 +5206,8 @@
         "regular_hours"
       ],
       "week": {
-        "open": 3,
-        "closed": 4
+        "open": 2,
+        "closed": 5
       }
     },
     {
@@ -6597,7 +6598,7 @@
     },
     "open_air": {
       "total": 127,
-      "settled": 123
+      "settled": 122
     },
     "untyped": 0
   },
@@ -6611,12 +6612,12 @@
   },
   "states": {
     "unknown": 189,
-    "open": 86,
-    "closed": 6
+    "open": 81,
+    "closed": 11
   },
   "unknown_reasons": {
-    "stale_source": 50,
-    "no_data": 134,
+    "stale_source": 51,
+    "no_data": 133,
     "irregular_closed": 4,
     "rule_unsupported": 1
   }

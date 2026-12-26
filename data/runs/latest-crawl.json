@@ -5,21 +5,23 @@
     "https://www.pref.kagawa.lg.jp/kmuseum/: HTTP 404",
     "https://www.pref.kagawa.lg.jp/cgi-bin/page/list.php?tpl_type=2&dept_code=&page_type=4&tpl_id=&dir=%2Fkmuseum%2F&link_page_id=15840: robots.txt により拒否",
     "https://www.pref.kagawa.lg.jp/kmuseum/kmuseum/riyou/kfvn.html: HTTP 404",
+    "https://benesse-artsite.jp/art/chichu.html: robots.txt 503: 今回は巡回しない",
+    "https://benesse-artsite.jp/general-information.html: robots.txt 503: 今回は巡回しない",
     "https://benesse-artsite.jp/art/teshima-artmuseum.html: robots.txt 503: 今回は巡回しない",
     "https://benesse-artsite.jp/general-information.html: robots.txt 503: 今回は巡回しない",
     "https://benesse-artsite.jp/news/: robots.txt 503: 今回は巡回しない",
     "https://benesse-artsite.jp/calendar/: robots.txt 503: 今回は巡回しない",
-    "http://www.pref.kagawa.lg.jp/higashiyama/: HTTP 503",
-    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/information.html: HTTP 503",
-    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/access.html: HTTP 503",
-    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/list1.html: HTTP 503",
+    "http://www.pref.kagawa.lg.jp/higashiyama/: robots.txt 503: 今回は巡回しない",
+    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/information.html: robots.txt 503: 今回は巡回しない",
+    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/access.html: robots.txt 503: 今回は巡回しない",
+    "http://www.pref.kagawa.lg.jp/higasiyamakaii/higashiyama/list1.html: robots.txt 503: 今回は巡回しない",
     "https://www.my-kagawa.jp/point/308: HTTP 404",
     "https://www.pref.kagawa.lg.jp/setorekishi/: HTTP 404",
     "https://www.my-kagawa.jp/point/30: HTTP 404",
     "http://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/sanuki.html: HTTP 404"
   ],
   "extraction_metrics": null,
-  "finished_at": "2026-12-25T23:42:54Z",
+  "finished_at": "2026-12-26T23:32:25Z",
   "llm": {
     "cached_calls": 0,
     "calls": 0,
@@ -32,15 +34,15 @@
     "crawl": {
       "changed": 17,
       "daily_kinds_only": 9,
-      "errors": 15,
-      "fetched": 82,
-      "not_modified": 5,
-      "requests": 141,
-      "skipped_not_due": 232,
+      "errors": 17,
+      "fetched": 254,
+      "not_modified": 8,
+      "requests": 312,
+      "skipped_not_due": 61,
       "stale_cache": 0,
-      "unchanged": 70,
+      "unchanged": 245,
       "workers": 6
     }
   },
-  "started_at": "2026-12-25T23:40:04Z"
+  "started_at": "2026-12-26T23:21:26Z"
 }

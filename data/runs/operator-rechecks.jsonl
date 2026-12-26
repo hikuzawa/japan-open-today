@@ -598,3 +598,13 @@
 {"at": "2026-12-26T08:43:57+09:00", "result": "ok", "key": "kagawa-p4337", "label": "【施設見学】かどや製油（株）今昔館（kagawa-p4337）"}
 {"at": "2026-12-26T08:43:57+09:00", "result": "ok", "key": "kagawa-p443", "label": "高松市塩江美術館（ホタルの里美術館）（kagawa-p443）"}
 {"at": "2026-12-26T08:43:57+09:00", "result": "ok", "key": "kagawa-p447", "label": "商工奨励館（栗林公園内）（kagawa-p447）"}
+{"at": "2026-12-27T08:33:23+09:00", "result": "fail", "key": "kagawa-tamamo", "label": "高松城跡 玉藻公園（kagawa-tamamo）", "reason": "根拠の引用がページに無い: 史跡高松城跡(高松市立玉藻公園) … Copyright © Takamatsu", "failures": 61}
+{"at": "2026-12-27T08:33:23+09:00", "result": "fail", "key": "kagawa-88shikokuhenro", "label": "屋島寺（kagawa-88shikokuhenro）", "reason": "根拠の引用がページに無い: 南面山 千光院 屋島寺 – （一社）四国八十八ヶ所霊場会", "failures": 34}
+{"at": "2026-12-27T08:33:23+09:00", "result": "fail", "key": "kagawa-hoshoin", "label": "宝生院のシンパク（kagawa-hoshoin）", "reason": "根拠の引用がページに無い: 【公式】宝生院 高野山真言宗 小豆島霊場第五十四番札所 -樹齢1600年を超える", "failures": 27}
+{"at": "2026-12-27T08:33:23+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-245", "label": "根香寺（kagawa-88shikokuhenro-245）", "reason": "根拠の引用がページに無い: 青峰山 千手院 根香寺 – （一社）四国八十八ヶ所霊場会", "failures": 34}
+{"at": "2026-12-27T08:33:23+09:00", "result": "fail", "key": "kagawa-mannou-mori-89", "label": "香川県満濃池森林公園（kagawa-mannou-mori-89）", "reason": "根拠の引用がページに無い: 指定管理者 香川県造園事業協同組合 ──────────────── 4 2 8", "failures": 66}
+{"at": "2026-12-27T08:33:23+09:00", "result": "fail", "key": "kagawa-88shikokuhenro-174", "label": "天皇寺（kagawa-88shikokuhenro-174）", "reason": "根拠の引用がページに無い: 金華山 高照院 天皇寺 – （一社）四国八十八ヶ所霊場会", "failures": 34}
+{"at": "2026-12-27T08:33:23+09:00", "result": "ok", "key": "kagawa-park-mino", "label": "ふれあいパークみの・天然いやだに温泉「大師の湯」（kagawa-park-mino）"}
+{"at": "2026-12-27T08:33:23+09:00", "result": "ok", "key": "kagawa-park-mino-380", "label": "コスモランドみの（kagawa-park-mino-380）"}
+{"at": "2026-12-27T08:33:23+09:00", "result": "ok", "key": "kagawa-pref", "label": "香川県庁舎（本館）（kagawa-pref）"}
+{"at": "2026-12-27T08:33:23+09:00", "result": "ok", "key": "kagawa-ritsurin", "label": "栗林公園（kagawa-ritsurin）"}
